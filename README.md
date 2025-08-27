@@ -71,4 +71,4 @@ Contributions are welcome!
 Your privacy is important to us. Please review our [Privacy Policy](assets/PRIVACY_POLICY.md) to understand how the app handles your data (spoiler: it's all local and we respect your privacy!).
 
 ## Installation Guide
-Please rever [Installation Guide](assets/INSTALLATION_GUIDE.md) for more details in setting the app.
+Please refer [Installation Guide](assets/INSTALLATION_GUIDE.md) for more details in setting the app.
